@@ -10,4 +10,4 @@ As a player, you are tasked with gauging the opinion of your opponents using bod
 
  ***[Rules](https://github.com/CS-262wingdings/materials/wiki/How-to-play)***
 
- ***[Non-functional Requirements](non-functional-requirements.md)***
+ ***[Non-functional Requirements](https://github.com/CS-262wingdings/materials/blob/master/non-functional-requirements.md)***
